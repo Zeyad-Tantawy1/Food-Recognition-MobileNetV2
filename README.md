@@ -32,4 +32,4 @@ jupyter notebook "Task-5.ipynb"
 
 ---
 
-Built by **Zeyad Tantawy** as part of the Prodigy InfoTech Machine Learning internship (Task 5) · [LinkedIn](https://www.linkedin.com/in/zeyad-tantawy-6a5859314/) · [GitHub](https://github.com/Zeyad-Tantawy1)
+Built by **Zeyad Tantawy** as part of the Prodigy InfoTech Machine Learning internship (Task 5) · [LinkedIn](https://www.linkedin.com/in/zeyad-tantawy/) · [GitHub](https://github.com/Zeyad-Tantawy1)
